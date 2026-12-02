@@ -1,0 +1,6 @@
+{
+  "name": "Apex GT — 3D Circuit Racing",
+  "description": "High-speed 3D car racing game featuring sculpted sports cars, three scenic circuits, drifting, nitro boost, AI rivals, and live race telemetry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
